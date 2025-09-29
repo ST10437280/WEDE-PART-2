@@ -1,0 +1,94 @@
+/* ========================================
+    Base Styles and Typography
+======================================== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    margin: 20px;
+
+}
+
+
+/* Headings */
+h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #e60073; /* Pink color */
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: 333;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* Links */
+a {
+    color: #0066cc; 
+    text-decoration: none;
+}
+
+a:hover {
+    color: #e60073
+}
+
+/* Buttons */
+button,  {.btn {
+    background-color: #e60073; /* Pink color */
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color  0.3s ease;
+}
+
+button:hover,  {.btn:hover {
+    background-color: #cc005c; /* Darker pink on hover */
+
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav a {
+    margin-right: 15px;
+    font-weight: 500;
+}
+
+/*Responsive Layout */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+    h2 {
+        font-size: 20px;
+    }
+    nav a {
+        display: block;
+        margin-bottom: 10px;
+    }
+    
+}
